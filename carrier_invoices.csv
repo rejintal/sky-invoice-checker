@@ -1,0 +1,7 @@
+load_id,invoice_no,billed_amount,billed_miles,notes
+LD-1001,INV-9001,1250.00,210,Standard haul
+LD-1002,INV-9002,2100.00,340,Added detention fee
+LD-1003,INV-9003,3100.00,795,Detour mileage claimed
+LD-1004,INV-9004,650.00,85,Standard haul
+LD-1004,INV-9005,650.00,85,Duplicate billing
+LD-1006,INV-9006,1400.00,260,Unmatched load ID
