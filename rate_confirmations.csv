@@ -1,0 +1,6 @@
+load_id,carrier,lane,expected_amount,expected_miles
+LD-1001,Apex Freight,Tracy CA -> Reno NV,1250.00,210
+LD-1002,SwiftLine Logistics,Tracy CA -> Los Angeles CA,1850.00,340
+LD-1003,Valley Haulers,Stockton CA -> Phoenix AZ,3100.00,740
+LD-1004,Sierra Transport,Oakland CA -> Sacramento CA,650.00,85
+LD-1005,Pacific Carriers,Tracy CA -> Seattle WA,3900.00,820
